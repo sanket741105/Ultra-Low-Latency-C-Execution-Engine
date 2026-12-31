@@ -1,0 +1,9 @@
+build/
+plots/
+*.exe
+*.o
+*.obj
+*.out
+*.png
+__pycache__/
+bench_output.txt
